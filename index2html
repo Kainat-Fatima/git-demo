@@ -1,0 +1,31 @@
+
+    <video width="500px" height="1000px" controls>
+        <source src="media/video1.mp4" type="mp4" >
+    </video>
+
+
+
+    <!-- <figure>
+    <img src="media/gym.jpg" alt="gym-pic" width="900px" height="800px">
+    <figcaption>gym holic</figcaption>
+    </figure>
+
+    <video src="media/video1.mp4" width="600px" height="1000px" controls></video>
+
+    <audio src="media/broken-audio-file-distortion-104395.mp3" controls>
+       
+    </audio>
+    <br>
+
+    <iframe src="https://codegirls.consulnet.net" width="500px" height="900px"></iframe>
+
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc5nS5uWJ2HF4o1h0ahxhJXlA6qZ-9qwM2GLusLyvuVoTaE4A/viewform?embedded=true" width="700" height="520" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/0DWovasBi7E?si=ytA2lR1qVOkQBbyI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uFa6urPkK4c?si=vWBdK2d_LMGiPB6Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+</body>
+</html>
+
+
+
+<!--Insert two images using free images (download it from internet) insert any one video as well -->

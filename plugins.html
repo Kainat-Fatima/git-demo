@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Serenity Spa</title>
+
+  <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <!-- Slick Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+  <!-- Lightbox CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+
+  <style>
+    body {margin: 0; font-family: Arial, sans-serif; line-height: 1.6;}
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("https://images.unsplash.com/photo-1540555700478-4be289fbecef") center/cover;
+      color: white;
+      display: flex; align-items: center; justify-content: center; text-align: center; flex-direction: column;
+    }
+    header h1 {font-size: 50px; margin-bottom: 10px;}
+    header button {padding: 12px 25px; border: none; background: #e11d48; color: white; font-size: 16px; border-radius: 5px; cursor: pointer;}
+    section {padding: 80px 10%;}
+    .services, .packages {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;}
+    .card {background: #f8f8f8; padding: 25px; border-radius: 10px; text-align: center;}
+    .testimonials {background: #fdf2f8;}
+    footer {background: #111; color: white; text-align: center; padding: 20px;}
+    .slider img {width: 100%; border-radius: 10px;}
+    .gallery img {width: 100%; border-radius: 10px; cursor: pointer;}
+    .slick-prev:before, .slick-next:before {color: #e11d48;}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 data-aos="fade-down">Relax. Refresh. Renew.</h1>
+    <p data-aos="fade-up">Luxury spa treatments to relax your body and mind</p>
+    <button data-aos="zoom-in">Book Appointment</button>
+  </header>
+
+  <section>
+    <h2 data-aos="fade-right">About Us</h2>
+    <p data-aos="fade-left">
+      Welcome to Serenity Spa, where peace meets perfection.
+      Our certified therapists provide relaxing treatments using natural products in a calm environment.
+    </p>
+  </section>
+
+  <section>
+    <h2 data-aos="fade-up">Our Services</h2>
+    <div class="services">
+      <div class="card" data-aos="fade-up"><h3>Swedish Massage</h3><p>Gentle massage to reduce stress and improve circulation.</p></div>
+      <div class="card" data-aos="fade-up" data-aos-delay="200"><h3>Aromatherapy</h3><p>Essential oils to calm your senses and relax your mind.</p></div>
+      <div class="card" data-aos="fade-up" data-aos-delay="400"><h3>Facial Treatment</h3><p>Deep cleansing for fresh and glowing skin.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-aos="zoom-in">Our Packages</h2>
+    <div class="packages">
+      <div class="card" data-aos="flip-left"><h3>Basic Relax</h3><p>30-minute massage + steam session</p></div>
+      <div class="card" data-aos="flip-left" data-aos-delay="200"><h3>Premium Care</h3><p>60-minute massage + facial + aromatherapy</p></div>
+      <div class="card" data-aos="flip-left" data-aos-delay="400"><h3>Luxury Spa Day</h3><p>Full day access + all treatments</p></div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2 data-aos="fade-up">Client Testimonials</h2>
+    <div class="slider">
+      <div class="card"><p>“Best spa experience ever. Very relaxing!”<br><strong>— Ayesha Khan</strong></p></div>
+      <div class="card"><p>“Professional staff and peaceful environment.”<br><strong>— Ali Raza</strong></p></div>
+      <div class="card"><p>“Perfect place to unwind after a long week.”<br><strong>— Sara Ahmed</strong></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-aos="fade-up">Gallery</h2>
+    <div class="gallery" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:15px;">
+      <a href="https://images.unsplash.com/photo-1556228720-6f9a92c8f053" data-lightbox="spa-gallery"><img src="https://images.unsplash.com/photo-1556228720-6f9a92c8f053" alt="Spa 1"></a>
+      <a href="https://images.unsplash.com/photo-1588776814546-07c2b5a820f8" data-lightbox="spa-gallery"><img src="https://images.unsplash.com/photo-1588776814546-07c2b5a820f8" alt="Spa 2"></a>
+      <a href="https://images.unsplash.com/photo-1605296867304-46d5465a13f1" data-lightbox="spa-gallery"><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1" alt="Spa 3"></a>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-aos="fade-up">Contact Us</h2>
+    <p data-aos="fade-up">📍 Main Boulevard, City Center <br>📞 +92 300 1234567 <br>📧 info@serenityspa.com</p>
+  </section>
+
+  <footer>© 2026 Serenity Spa. All Rights Reserved.</footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+    $('.slider').slick({
+      dots: true,
+      arrows: true,
+      autoplay: true,
+      autoplaySpeed: 2000
+    });
+  </script>
+
+</body>
+</html>
